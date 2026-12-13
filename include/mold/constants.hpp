@@ -18,5 +18,4 @@ inline constexpr std::uint16_t kMaxDataCount  = 0xFFFE;			// data packet capacit
 
 inline constexpr std::size_t kMaxPacketSize   = 1400;
 
-}
-
+}	// namespace mold
